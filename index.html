@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echarme Kaya</title>
+<meta name="description" content="Finalista de Engenharia Eletrotécnica e das Telecomunicações. Projetos de eletrónica, PCB, programação e telecomunicações.">
+<meta property="og:title" content="Echarme Kaya">
+<meta property="og:description" content="Finalista de Engenharia Eletrotécnica e das Telecomunicações. Projetos de eletrónica, PCB, programação e telecomunicações.">
+<meta property="og:image" content="https://kayaboook.github.io/lampada-larga.jpg">
+<meta property="og:url" content="https://kayaboook.github.io/">
+<link rel="icon" href="lampada.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#0f0536;--deep:#0a0326;--panel:#1a0d57;--ink:#f3f0ff;--soft:#c9c2f2;--blue:#7fb2ff;--hot:#ffb04d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:17px/1.55 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h2{font-size:clamp(32px,4.4vw,48px);line-height:1.08;font-weight:700;text-wrap:balance}
+h3{font-size:24px;line-height:1.2;font-weight:600;text-wrap:balance}
+p{max-width:60ch;text-wrap:pretty}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.band{padding:clamp(56px,7vw,100px) 0}
+.in{width:min(1160px,100% - max(10vw,40px));margin:0 auto}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:24px;font-weight:600;text-decoration:none;border:2px solid var(--blue)}
+.btn.main{background:var(--hot);border-color:var(--hot);color:#1c0a02}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#0a0326}
+.btn.main:hover{background:#ffd08f;border-color:#ffd08f}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+nav{position:sticky;top:0;z-index:5;background:var(--deep)}
+nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+nav a{text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:44px}
+nav a:hover{color:var(--hot)}
+nav .me{font-weight:700;font-size:20px;white-space:nowrap}
+nav div div{display:flex;gap:clamp(16px,3vw,36px)}
+
+header{position:relative;background:#0a0330;display:grid;align-items:center;min-height:min(calc(94vh - 60px),780px);overflow:clip}
+header picture{position:absolute;inset:0}
+header picture img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;animation:on 1.5s linear}
+@keyframes on{0%{filter:brightness(.12)}18%{filter:brightness(.9)}24%{filter:brightness(.2)}44%{filter:brightness(.25)}50%{filter:brightness(1.25)}58%{filter:brightness(.5)}70%,100%{filter:none}}
+header picture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a0330f2 0 28%,#0a033000 58%)}
+.who{position:relative;padding:48px 0}
+.who>*{max-width:500px}
+h1{font-size:clamp(46px,6.4vw,84px);line-height:.98;font-weight:700}
+.say{font-size:clamp(22px,2.3vw,28px);line-height:1.25;font-weight:500;color:var(--hot);margin:20px 0 16px;text-wrap:balance}
+.who .btns{margin-top:28px}
+
+#ohm{background:var(--deep)}
+.lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ctl{display:grid;gap:22px}
+.ctl label{display:flex;justify-content:space-between;font-weight:600;font-size:19px}
+output{font-variant-numeric:tabular-nums;color:var(--blue)}
+input{width:100%;height:44px;margin:0;accent-color:var(--hot);cursor:pointer}
+#msg{min-height:3.1em;color:var(--soft)}
+#cir{width:100%;height:auto;background:var(--panel);border-radius:24px}
+#cir text{font-family:Saira,system-ui,sans-serif;font-weight:600;fill:var(--ink);font-variant-numeric:tabular-nums}
+
+.pj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,64px) clamp(24px,3.4vw,44px);margin-top:clamp(28px,4vw,48px)}
+.pj article{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.pic{width:100%;aspect-ratio:16/10;border-radius:20px;overflow:hidden;background:var(--panel);margin-bottom:10px;display:grid;place-items:center}
+.pic svg,.pic img{width:100%;height:100%}
+.pic img{object-fit:cover}
+.pic .osc{object-fit:contain;background:#000}
+.pj p{color:var(--soft)}
+.pj small{font-size:15px;color:var(--blue);font-weight:500}
+.pj a{color:var(--hot);font-weight:600;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.pj a:hover{color:#ffd08f}
+
+#sobre{background:var(--hot);color:#1c0a02}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px)}
+.two p{font-size:19px;margin-top:18px}
+.two ul{margin:10px 0 0;padding:0;list-style:none;font-size:20px;font-weight:500}
+.two li{padding:11px 0;border-bottom:2px solid #1c0a02}
+.two li:last-child{border:0}
+
+footer{background:var(--deep)}
+footer p{margin:16px 0 28px}
+
+@media(max-width:860px){
+header{display:block;min-height:0}
+header picture{position:static;display:block}
+header picture img{height:auto;aspect-ratio:1/.92}
+header picture::after{display:none}
+.who{padding:28px 0 52px}
+.who>*{max-width:none}
+.lab{grid-template-columns:minmax(0,1fr)}
+#cir{order:-1}
+}
+@media(max-width:680px){.pj,.two{grid-template-columns:minmax(0,1fr)}nav .me{font-size:17px}nav a{font-size:15px}nav div div{gap:14px}nav .in{gap:10px}}
+@media(max-width:380px){nav .me{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Secções"><div class="in"><a class="me" href="#topo">Echarme Kaya</a><div><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#contacto">Contacto</a></div></div></nav>
+
+<header id="topo">
+<picture><source media="(max-width:860px)" srcset="lampada.jpg"><img src="lampada-larga.jpg" alt="Lâmpada de vidro com a letra E acesa e relâmpagos lá dentro, sobre uma placa de circuito iluminada"></picture>
+<div class="in who">
+<h1>Echarme Kaya</h1>
+<p class="say">No tempo certo, tudo entra em circuito.</p>
+<p>Finalista de Engenharia Eletrotécnica e das Telecomunicações na EST, em Castelo Branco. Desenho placas, programo e trabalho com eletrónica e telecomunicações.</p>
+<p class="btns"><a class="btn main" href="#projetos">Ver projetos</a><a class="btn" href="#contacto">Falar comigo</a></p>
+</div>
+</header>
+
+<section class="band" id="projetos"><div class="in">
+<h2>Projetos em que trabalhei</h2>
+<div class="pj">
+<article>
+<div class="pic"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Bobina de deteção sobre o solo com um objeto metálico enterrado"><path d="M0 178H480V270H0Z" fill="#0a0326"/><g fill="none" stroke="#6fa8ff" stroke-width="5"><path d="M150 196a90 26 0 0 0 180 0" opacity=".9"/><path d="M118 206a122 44 0 0 0 244 0" opacity=".55"/><path d="M86 214a154 60 0 0 0 308 0" opacity=".3"/></g><ellipse cx="240" cy="160" rx="92" ry="20" fill="none" stroke="#ffb04d" stroke-width="12"/><path d="M240 150V84" stroke="#f3f0ff" stroke-width="10"/><rect x="176" y="38" width="128" height="50" rx="12" fill="#f3f0ff"/><circle cx="204" cy="63" r="9" fill="#ffb04d"/><path d="M228 63h54" stroke="#1a0d57" stroke-width="7" stroke-linecap="round"/><rect x="214" y="222" width="52" height="16" rx="8" fill="#ffb04d"/></svg></div>
+<h3>Robô detetor de metais</h3><p>Experiência em investigação num robô que procura metal no solo, pensado para a deteção de minas.</p><small>Investigação, robótica, sensores</small>
+</article>
+<article>
+<div class="pic"><img src="fonte12v.jpg" alt="Vista 3D da placa da fonte de 12 volts" loading="lazy"></div>
+<h3>Placa de uma fonte de 12 V</h3><p>PCB de duas camadas, com 90 × 60 mm, para uma fonte regulada com o 7812. Esquema, placa e vista 3D feitos em KiCad. Trabalho de grupo em Sistemas Embebidos.</p><small>KiCad, desenho de PCB</small><a href="https://github.com/Kayaboook/TP1_fonte-_de_alimentacao">Ver a documentação no GitHub</a>
+</article>
+<article>
+<div class="pic"><img src="nrf52840.jpg" alt="Vista 3D da placa com o microcontrolador nRF52840 e a antena impressa" loading="lazy"></div>
+<h3>Placa com nRF52840</h3><p>Placa de 50 × 40 mm para um microcontrolador com Bluetooth, com antena impressa e programação por SWD. Trabalho de grupo em Sistemas Embebidos.</p><small>KiCad, desenho de PCB</small><a href="https://github.com/Kayaboook/placa-nrf52840">Ver o projeto no GitHub</a>
+</article>
+<article>
+<div class="pic"><img class="osc" src="onda.png" alt="Onda sinusoidal gerada pela STM32, medida no osciloscópio" loading="lazy"></div>
+<h3>Programas para a STM32</h3><p>Cinco programas em C para a placa NUCLEO-L452RE-P, até um menu por porta série que gera ondas, lê a temperatura e controla LEDs por PWM. Na imagem, uma das ondas no osciloscópio. Trabalho de grupo em Sistemas Embebidos.</p><small>C, STM32, eletrónica</small><a href="https://github.com/Kayaboook/stm32-nucleo-l452re">Ver o projeto no GitHub</a>
+</article>
+<article>
+<div class="pic"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Microprocessador 8085 com uma chave de acesso"><g stroke="#6fa8ff" stroke-width="9" stroke-linecap="round"><path d="M104 74V44M148 74V44M192 74V44M236 74V44M280 74V44M324 74V44M368 74V44M104 226V196M148 226V196M192 226V196M236 226V196M280 226V196M324 226V196M368 226V196"/></g><rect x="70" y="74" width="332" height="122" rx="10" fill="#0a0326" stroke="#f3f0ff" stroke-width="6"/><path d="M70 118a18 18 0 0 1 0 34" fill="#1a0d57" stroke="#f3f0ff" stroke-width="6"/><text x="116" y="152" font-family="Saira,sans-serif" font-weight="700" font-size="50" fill="#f3f0ff">8085</text><g fill="none" stroke="#ffb04d" stroke-width="10" stroke-linecap="round"><circle cx="294" cy="135" r="20"/><path d="M314 135H370M352 135V152M370 135V148"/></g></svg></div>
+<h3>Validação de acessos no 8085</h3><p>Sistema que confirma utilizador e palavra-passe, escrito em Assembly para o microprocessador Intel 8085. Trabalho de grupo em Sistemas com Microprocessadores.</p><small>Assembly, microprocessadores</small><a href="https://github.com/Kayaboook/Validacao-acessos-8085">Ver o código no GitHub</a>
+</article>
+<article>
+<div class="pic"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Onda modulada em amplitude, com a envolvente a laranja"><path id="am" fill="none" stroke="#6fa8ff" stroke-width="4" stroke-linejoin="round"/><path id="ev" fill="none" stroke="#ffb04d" stroke-width="6" stroke-linecap="round"/></svg></div>
+<h3>Simulador de modulação AM e FM</h3><p>Simulador no navegador, com controlos em tempo real, para ver como o sinal muda. Acompanhado por gráficos gerados em Python.</p><small>Telecomunicações, JavaScript, Python</small>
+</article>
+</div>
+</div></section>
+
+<section class="band" id="ohm"><div class="in lab">
+<div class="ctl">
+<h2>Acende a lâmpada com a lei de Ohm</h2>
+<p>Muda a tensão e a resistência e vê a corrente a correr no circuito.</p>
+<div><label for="v">Tensão <output id="vo" for="v">9 V</output></label><input id="v" type="range" min="0" max="12" step="0.5" value="9"></div>
+<div><label for="r">Resistência <output id="ro" for="r">220 Ω</output></label><input id="r" type="range" min="100" max="1000" step="10" value="220"></div>
+<p id="msg" aria-live="polite">I = V / R = 9 V / 220 Ω = 40,9 mA</p>
+</div>
+<svg id="cir" viewBox="0 0 620 400" role="img" aria-label="Circuito com uma pilha, uma resistência e uma lâmpada com a letra E">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#ffd08f"/><stop offset=".45" stop-color="#ffb04d" stop-opacity=".55"/><stop offset="1" stop-color="#ffb04d" stop-opacity="0"/></radialGradient></defs>
+<circle id="glow" cx="490" cy="200" r="126" fill="url(#g)"/>
+<g fill="none" stroke="#7fb2ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path id="w1" d="M130 184V66H218L228 46L248 86L268 46L288 86L308 46L328 86L338 66H490V140"/><path id="w2" d="M490 260V338H130V216"/></g>
+<g id="dots" fill="none" stroke="#ffb04d" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 34"><path d="M130 184V66H218L228 46L248 86L268 46L288 86L308 46L328 86L338 66H490V140"/><path d="M490 260V338H130V216"/></g>
+<path d="M92 184H168" stroke="#f3f0ff" stroke-width="8" stroke-linecap="round"/><path d="M112 216H148" stroke="#f3f0ff" stroke-width="14" stroke-linecap="round"/>
+<circle cx="490" cy="200" r="60" fill="#0a0326" fill-opacity=".55" stroke="#f3f0ff" stroke-width="6"/>
+<path id="fil" d="M512 170H470V230H512M470 200H506" fill="none" stroke="#ffb04d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="vt" x="80" y="209" text-anchor="end" font-size="26">9 V</text><text id="rt" x="278" y="126" text-anchor="middle" font-size="26">220 Ω</text>
+<text id="i" x="292" y="222" text-anchor="middle" font-size="48" style="font-weight:700;fill:#ffb04d">40,9 mA</text><text x="292" y="256" text-anchor="middle" font-size="24" style="font-weight:500">corrente</text>
+</svg>
+</div></section>
+
+<section class="band" id="sobre"><div class="in two">
+<div><h2>Estudei o frio. Agora trato da corrente.</h2><p>Tenho formação profissional em frio e climatização. Agora estou no último ano do curso e quero fazer carreira em eletrónica e telecomunicações.</p></div>
+<div><h3>Onde me sinto em casa</h3><ul><li>Eletrónica e análise de circuitos</li><li>Desenho de PCB</li><li>Programação</li><li>Telecomunicações</li><li>Inglês</li></ul></div>
+</div></section>
+
+<footer class="band" id="contacto"><div class="in">
+<h2>Tens um projeto ou uma vaga? Fala comigo.</h2>
+<p>Procuro oportunidades em eletrónica e telecomunicações.</p>
+<div class="btns"><a class="btn main" href="https://www.linkedin.com/in/echarme-kaya-6a39192b3/">LinkedIn</a><a class="btn" href="https://www.instagram.com/echarme.ohm/">Instagram</a><a class="btn" href="https://github.com/Kayaboook">GitHub</a></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),v=$('v'),r=$('r');
+const f=(n,d)=>n.toLocaleString('pt-PT',{minimumFractionDigits:d,maximumFractionDigits:d});
+let I=0,off=0,last=0,seen=false;
+const draw=()=>{
+ const V=+v.value,R=+r.value;I=V/R*1000;
+ const b=Math.pow(I/120,.45),vs=f(V,V%1?1:0)+' V';
+ $('vo').textContent=$('vt').textContent=vs;$('ro').textContent=$('rt').textContent=R+' Ω';
+ $('i').textContent=f(I,1)+' mA';
+ $('msg').textContent='I = V / R = '+vs+' / '+R+' Ω = '+f(I,1)+' mA. '+(V===0?'Sem tensão não há corrente.':I<15?'Pouca corrente, luz fraca.':I<70?'Já se vê bem.':'Brilho forte.');
+ $('glow').style.opacity=b;$('fil').style.opacity=.18+.82*b;$('dots').style.opacity=V?1:0;
+};
+v.oninput=r.oninput=draw;draw();
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const step=t=>{if(!seen)return;off-=Math.min(t-last,50)*I*.0022;last=t;$('dots').setAttribute('stroke-dashoffset',(off%34).toFixed(1));requestAnimationFrame(step)};
+if(!calm)new IntersectionObserver(e=>{const s=e[e.length-1].isIntersecting;if(s&&!seen){seen=true;last=performance.now();requestAnimationFrame(step)}else if(!s)seen=false}).observe($('cir'));
+let a='',e='';
+for(let x=20;x<=460;x+=1){const m=62+42*Math.sin((x-20)/440*Math.PI*4);a+=(a?'L':'M')+x+' '+(135-m*Math.sin((x-20)/440*Math.PI*52)).toFixed(1);e+=(e?'L':'M')+x+' '+(135-m).toFixed(1)}
+$('am').setAttribute('d',a);$('ev').setAttribute('d',e);
+}
+</script>
+</body>
+</html>
