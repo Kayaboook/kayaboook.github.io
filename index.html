@@ -2,195 +2,296 @@
 <html lang="pt-PT">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Echarme Kaya</title>
-<meta name="description" content="Finalista de Engenharia Eletrotécnica e das Telecomunicações. Projetos de eletrónica, PCB, programação e telecomunicações.">
-<meta property="og:title" content="Echarme Kaya">
-<meta property="og:description" content="Finalista de Engenharia Eletrotécnica e das Telecomunicações. Projetos de eletrónica, PCB, programação e telecomunicações.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echarme Kaya | Engenharia Eletrotécnica e Telecomunicações</title>
+<meta name="robots" content="index,follow">
+<meta name="description" content="Portfólio de Echarme Kaya: projetos de eletrónica, RF, antenas, sistemas embebidos, redes e programação.">
+<meta property="og:title" content="Echarme Kaya | Portfólio">
+<meta property="og:description" content="Engenharia Eletrotécnica e Telecomunicações — projetos práticos em eletrónica, RF, redes e programação.">
 <meta property="og:image" content="https://kayaboook.github.io/lampada-larga.jpg">
-<meta property="og:url" content="https://kayaboook.github.io/">
+<link rel="canonical" href="https://kayaboook.github.io/">
 <link rel="icon" href="lampada.jpg">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700;800&family=Saira+Condensed:wght@600;700;800&display=swap">
 <style>
-:root{--bg:#0f0536;--deep:#0a0326;--panel:#1a0d57;--ink:#f3f0ff;--soft:#c9c2f2;--blue:#7fb2ff;--hot:#ffb04d}
+:root{--bg:#07080d;--panel:#101117;--panel2:#14151d;--ink:#f5f5f7;--soft:#c1c1cc;--line:#30313c;--orange:#ff9418;--orange2:#ffb13b;--max:1440px}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:17px/1.55 Saira,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p{margin:0}
-h2{font-size:clamp(32px,4.4vw,48px);line-height:1.08;font-weight:700;text-wrap:balance}
-h3{font-size:24px;line-height:1.2;font-weight:600;text-wrap:balance}
-p{max-width:60ch;text-wrap:pretty}
-img,svg{max-width:100%;display:block}
-a{color:inherit}
-.band{padding:clamp(56px,7vw,100px) 0}
-.in{width:min(1160px,100% - max(10vw,40px));margin:0 auto}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:24px;font-weight:600;text-decoration:none;border:2px solid var(--blue)}
-.btn.main{background:var(--hot);border-color:var(--hot);color:#1c0a02}
-.btn:hover{background:var(--blue);border-color:var(--blue);color:#0a0326}
-.btn.main:hover{background:#ffd08f;border-color:#ffd08f}
-:focus-visible{outline:3px solid #fff;outline-offset:3px}
-
-nav{position:sticky;top:0;z-index:5;background:var(--deep)}
-nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
-nav a{text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:44px}
-nav a:hover{color:var(--hot)}
-nav .me{font-weight:700;font-size:20px;white-space:nowrap}
-nav div div{display:flex;gap:clamp(16px,3vw,36px)}
-
-header{position:relative;background:#0a0330;display:grid;align-items:center;min-height:min(calc(94vh - 60px),780px);overflow:clip}
-header picture{position:absolute;inset:0}
-header picture img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;animation:on 1.5s linear}
-@keyframes on{0%{filter:brightness(.12)}18%{filter:brightness(.9)}24%{filter:brightness(.2)}44%{filter:brightness(.25)}50%{filter:brightness(1.25)}58%{filter:brightness(.5)}70%,100%{filter:none}}
-header picture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a0330f2 0 28%,#0a033000 58%)}
-.who{position:relative;padding:48px 0}
-.who>*{max-width:500px}
-h1{font-size:clamp(46px,6.4vw,84px);line-height:.98;font-weight:700}
-.say{font-size:clamp(22px,2.3vw,28px);line-height:1.25;font-weight:500;color:var(--hot);margin:20px 0 16px;text-wrap:balance}
-.who .btns{margin-top:28px}
-
-#ohm{background:var(--deep)}
-.lab{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
-.ctl{display:grid;gap:22px}
-.ctl label{display:flex;justify-content:space-between;font-weight:600;font-size:19px}
-output{font-variant-numeric:tabular-nums;color:var(--blue)}
-input{width:100%;height:44px;margin:0;accent-color:var(--hot);cursor:pointer}
-#msg{min-height:3.1em;color:var(--soft)}
-#cir{width:100%;height:auto;background:var(--panel);border-radius:24px}
-#cir text{font-family:Saira,system-ui,sans-serif;font-weight:600;fill:var(--ink);font-variant-numeric:tabular-nums}
-
-.pj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,64px) clamp(24px,3.4vw,44px);margin-top:clamp(28px,4vw,48px)}
-.pj article{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
-.pic{width:100%;aspect-ratio:16/10;border-radius:20px;overflow:hidden;background:var(--panel);margin-bottom:10px;display:grid;place-items:center}
-.pic svg,.pic img{width:100%;height:100%}
-.pic img{object-fit:cover}
-.pic .osc{object-fit:contain;background:#000}
-.pj p{color:var(--soft)}
-.pj small{font-size:15px;color:var(--blue);font-weight:500}
-.pj a{color:var(--hot);font-weight:600;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
-.pj a:hover{color:#ffd08f}
-
-#sobre{background:var(--hot);color:#1c0a02}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px)}
-.two p{font-size:19px;margin-top:18px}
-.two ul{margin:10px 0 0;padding:0;list-style:none;font-size:20px;font-weight:500}
-.two li{padding:11px 0;border-bottom:2px solid #1c0a02}
-.two li:last-child{border:0}
-
-footer{background:var(--deep)}
-footer p{margin:16px 0 28px}
-
-@media(max-width:860px){
-header{display:block;min-height:0}
-header picture{position:static;display:block}
-header picture img{height:auto;aspect-ratio:1/.92}
-header picture::after{display:none}
-.who{padding:28px 0 52px}
-.who>*{max-width:none}
-.lab{grid-template-columns:minmax(0,1fr)}
-#cir{order:-1}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Saira,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+h1,h2,h3,dd{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.04}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+img{display:block;max-width:100%}
+.container{width:min(var(--max),calc(100% - 7vw));margin:auto}
+nav{position:sticky;top:0;z-index:20;background:#07080df2;border-bottom:1px solid #292a32;backdrop-filter:blur(16px)}
+.navinner{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;font-size:26px;font-weight:800;white-space:nowrap}
+.brand img{width:42px;height:48px;object-fit:contain}
+.navlinks,.socials{display:flex;align-items:center;gap:clamp(16px,3vw,42px)}
+.navlinks a{height:70px;display:flex;align-items:center;position:relative;font-weight:500;white-space:nowrap}
+.navlinks a.active:after,.navlinks a:hover:after{content:"";position:absolute;bottom:12px;left:0;right:0;height:4px;background:var(--orange);border-radius:8px}
+.navlinks a:hover{color:var(--orange2)}
+.socials{gap:16px}
+.socials a{display:grid;place-items:center;font-size:22px;font-weight:700;width:28px;height:36px}
+.socials svg{width:23px;height:23px;fill:currentColor}
+.cv{border:1px solid var(--orange);color:var(--orange2);border-radius:9px;padding:8px 16px;display:flex;align-items:center;gap:9px;font-weight:700;white-space:nowrap}
+.cv svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2}
+.cv:hover{background:var(--orange);color:#09090d}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border:1px solid #a5a5b0;border-radius:9px;font-weight:700;transition:transform .2s,background .2s,border-color .2s}
+.btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+.btn:hover{transform:translateY(-2px);border-color:var(--orange)}
+.btn.primary{background:var(--orange);border-color:var(--orange);color:#08080c}
+.btn.primary:hover{background:var(--orange2)}
+/* HOME */
+#homeView{display:block}
+.hero{min-height:310px;position:relative;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero picture{position:absolute;inset:0}
+.hero picture img{width:100%;height:100%;object-fit:cover;object-position:center 47%}
+.hero picture:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07080df5 0%,#07080ddc 34%,#07080d35 73%,#07080d12),linear-gradient(0deg,#07080d22,#07080d20)}
+.heroContent{position:relative;padding:28px 0}
+.eyebrow{display:flex;align-items:center;gap:14px;color:#cbd5e4;letter-spacing:.15em;font-size:13px;font-weight:700;text-transform:uppercase}
+.eyebrow:before{content:"";width:38px;height:5px;border-radius:4px;background:var(--orange)}
+.hero h1{font-size:clamp(52px,6vw,78px);letter-spacing:-.03em;margin:8px 0 6px}
+.hero h1 span{color:var(--orange)}
+.hero p{max-width:590px;color:#f0f0f4;line-height:1.52;font-size:17px}
+.hero .btns{display:flex;gap:14px;margin-top:18px;flex-wrap:wrap}
+.section{padding:24px 0 30px}
+.sectionHead{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:16px}
+.sectionHead h2,.miniTitle{font-size:27px;display:flex;align-items:center;gap:12px;letter-spacing:-.02em}
+.sectionHead h2:before,.miniTitle:before{content:"";width:34px;height:5px;background:var(--orange);border-radius:4px;flex:none}
+.orangeLink{color:var(--orange2);font-weight:700;display:inline-flex;align-items:center;gap:10px}
+.orangeLink:hover{color:#ffd08c}
+.featured{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.projectCard{display:grid;grid-template-columns:46% 1fr;gap:16px;min-height:178px;padding:7px;border:1px solid #393a45;border-radius:15px;background:linear-gradient(120deg,#15161d,#0c0d12);box-shadow:0 6px 20px #00000014;transition:transform .22s,border-color .22s}
+.projectCard:hover{transform:translateY(-3px);border-color:#77717a}
+.projectCard .thumb{height:164px;overflow:hidden;border-radius:9px;background:#080910}
+.projectCard .thumb img{height:100%;width:100%;object-fit:cover}
+.cardText{padding:8px 8px 6px 0;position:relative}
+.cardText h3{font-size:21px;line-height:1.15;margin:2px 22px 8px 0}
+.cardText p{font-size:14px;color:#e0e0e7;line-height:1.45}
+.infoCard{grid-template-columns:minmax(0,1fr)!important}.infoCard:hover{transform:none;border-color:#393a45}
+.corner{position:absolute;top:2px;right:3px;color:var(--orange);font-size:24px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tags span{border:1px solid var(--orange);border-radius:6px;padding:2px 8px;color:var(--orange2);font-size:12px;font-weight:600}
+.lowerGrid{display:grid;grid-template-columns:1.05fr 1fr .92fr;gap:32px;padding:12px 0 28px}
+.lowerGrid>section{padding-right:26px;border-right:1px solid #33343e}
+.lowerGrid>section:last-child{border:0;padding:0}
+.miniTitle{font-size:25px;margin-bottom:14px}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.skill{min-height:76px;border:1px solid #30313b;background:#0d0e14;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;font-size:12px;line-height:1.3}
+.skill svg{width:24px;height:24px;stroke:var(--orange);fill:none;stroke-width:1.8;margin-bottom:5px}
+.experience{display:flex;gap:14px;padding:10px 0}
+.experience .symbol{width:58px;height:58px;flex:none;background:#24252c;border-radius:12px;display:grid;place-items:center;font-size:27px}
+.experience h3{font-size:20px;margin:4px 0 8px}
+.experience p,.about p{font-size:14px;color:#e0e0e8;line-height:1.6}
+.contactBand{margin:4px auto 28px;width:min(var(--max),calc(100% - 5.5vw));min-height:102px;border:1px solid #393a44;border-radius:14px;background:linear-gradient(100deg,#11121a,#0c0d13);display:grid;grid-template-columns:19% 1fr auto auto;gap:24px;align-items:center;padding:14px 28px 14px 0;overflow:hidden}
+.circuit{height:100%;min-height:82px;background:linear-gradient(90deg,#ff941833,#ff941800);position:relative}
+.circuit:before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent 0 12px,#ff941855 13px 14px,transparent 15px 26px);clip-path:polygon(0 0,85% 0,100% 30%,72% 30%,72% 70%,100% 70%,85% 100%,0 100%)}
+.contactBand h2{font-size:30px}
+.contactBand p{color:#dedee6}
+.contactActions{display:flex;gap:14px;align-items:center}
+.contactActions .btn{white-space:nowrap}
+.socialTiles{display:flex;gap:12px}
+.socialTiles a{width:48px;height:48px;border:1px solid #3c3d47;border-radius:10px;display:grid;place-items:center;font-size:23px;font-weight:700}
+.socialTiles svg{width:23px;height:23px;fill:currentColor}
+footer{padding:18px 0 30px;color:#858592;text-align:center;font-size:12px}
+/* PROJECTS VIEW */
+#projectsView{display:none}
+.projectIntro{padding:24px 0 20px;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.projectIntro:after{content:"";position:absolute;right:0;top:0;width:35%;height:100%;opacity:.55;background:repeating-linear-gradient(135deg,transparent 0 28px,#b65e0b22 29px 31px,transparent 32px 54px);mask-image:linear-gradient(90deg,transparent,#000)}
+.projectIntro .eyebrow{color:#d8d8e2}
+.projectIntro h1{font-size:clamp(52px,6vw,68px);margin:8px 0 4px;letter-spacing:-.03em}
+.projectIntro p{max-width:620px;color:#e1e1e8;font-size:17px;line-height:1.55}
+.viewer{padding-top:12px}
+.counter{text-align:right;font-size:19px;font-weight:700;padding:4px 10px 6px}
+.stage{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:30px;align-items:center;min-height:430px}
+.info{display:grid;position:relative}
+.info article{grid-area:1/1;visibility:hidden;opacity:0;align-self:center;pointer-events:none}
+.info article.on{visibility:visible;opacity:1;pointer-events:auto;animation:fadeup .35s ease both}
+@keyframes fadeup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.pos{color:var(--orange);font-size:15px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.info h2{font-size:clamp(40px,4vw,56px);margin:8px 0 12px;letter-spacing:-.02em}
+.info .d{font-size:17px;color:#e0e0e7;line-height:1.6;max-width:42ch}
+.metrics{display:flex;gap:0;margin:20px 0 24px;flex-wrap:wrap}
+.metrics div{padding:0 22px;border-right:1px solid #41414b;display:flex;flex-direction:column}
+.metrics div:first-child{padding-left:4px}
+.metrics div:last-child{border:0}
+.metrics dd{font-size:29px;white-space:nowrap}
+.metrics dt{color:#a7a7b2;font-size:14px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.actions .btn{min-height:48px;padding:0 18px}
+.field{height:430px;position:relative;overflow:hidden;border-radius:12px;background:radial-gradient(ellipse at 60% 18%,#324b6e 0%,#12243b 28%,#080b12 72%);box-shadow:inset 0 0 0 1px #ffffff08}
+.field:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,#9db7d00a 0 1px,transparent 1px 9px);opacity:.2}
+.beam{position:absolute;left:50%;top:-20%;width:80%;height:120%;transform:translateX(-50%);background:linear-gradient(180deg,#cbdcff30,#cbdcff00 75%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%)}
+.floor{position:absolute;left:8%;right:8%;bottom:3%;height:15%;border-radius:50%;background:radial-gradient(closest-side,#dbe6ff45,#dbe6ff10 65%,transparent)}
+.field>img{position:absolute;left:50%;bottom:10%;max-width:78%;max-height:80%;width:auto;height:auto;transform-origin:50% 100%;transform:translate(-50%,0) translate(var(--x,0),var(--y,0)) scale(var(--s,.3));opacity:var(--o,0);filter:brightness(var(--b,.3));z-index:var(--z,0);transition:transform .65s cubic-bezier(.2,.8,.2,1),opacity .5s,filter .5s;cursor:pointer}
+.field>img[src^="antenas"]{max-height:86%}
+.field>img[src^="stm32"]{max-width:70%;border-radius:8px}
+.field>button{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:10px;border:1px solid #e6e6ef;background:#080910c9;display:grid;place-items:center;z-index:12;cursor:pointer;transition:background .2s,color .2s}
+.field>button:hover{background:var(--orange);color:#07080d;border-color:var(--orange)}
+.field>button svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+#prev{left:12px}#next{right:12px}
+.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;padding:20px 0 32px}
+.tabs button{height:112px;padding:8px;border:1px solid #343540;border-radius:13px;background:linear-gradient(120deg,#12131a,#0a0b10);display:grid;grid-template-columns:42% 1fr;align-items:center;gap:10px;text-align:left;cursor:pointer;transition:transform .2s,border-color .2s,background .2s}
+.tabs button:hover{transform:translateY(-2px);border-color:#777}
+.tabs button[aria-current=true]{border:2px solid var(--orange);background:linear-gradient(120deg,#251b11,#111218);box-shadow:0 5px 22px #ff941817}
+.tabs img{width:100%;height:92px;object-fit:cover;border-radius:8px;background:#05060a}
+.tabs .tabLabel{font-size:12px;line-height:1.3;font-weight:700}
+.tabs .tabLabel small{display:block;color:#b9b9c3;font-size:11px;font-weight:500;margin-bottom:6px}
+@media(max-width:1100px){
+ .navinner{gap:12px}.brand{font-size:21px}.navlinks{gap:18px}.socials{gap:8px}
+ .featured{gap:12px}.projectCard{grid-template-columns:42% 1fr;gap:10px}.cardText h3{font-size:18px}
+ .lowerGrid{gap:18px}.lowerGrid>section{padding-right:14px}
+ .tabs{gap:8px}.tabs button{grid-template-columns:1fr;height:auto;min-height:100px}.tabs img{height:54px}.tabs .tabLabel{font-size:11px}
 }
-@media(max-width:680px){.pj,.two{grid-template-columns:minmax(0,1fr)}nav .me{font-size:17px}nav a{font-size:15px}nav div div{gap:14px}nav .in{gap:10px}}
-@media(max-width:380px){nav .me{display:none}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:800px){
+ .navinner{flex-wrap:wrap;padding:8px 0}.brand{margin-right:auto}.socials{display:none}.navlinks{order:3;width:100%;justify-content:space-between;gap:8px}.navlinks a{height:40px;font-size:13px}.navlinks a.active:after,.navlinks a:hover:after{bottom:0}
+ .hero{height:auto;min-height:360px}.hero picture img{object-position:60% center}.heroContent{padding:35px 0}.hero p{max-width:500px}
+ .featured{grid-template-columns:1fr}.projectCard{grid-template-columns:34% 1fr;min-height:130px}.projectCard .thumb{height:118px}
+ .lowerGrid{grid-template-columns:1fr;gap:22px}.lowerGrid>section{border-right:0;border-bottom:1px solid var(--line);padding:0 0 20px}
+ .contactBand{grid-template-columns:1fr;padding:20px;gap:12px}.circuit{display:none}.contactActions{flex-wrap:wrap}.socialTiles{margin-top:4px}
+ .stage{grid-template-columns:1fr;gap:16px}.field{order:-1;height:350px}.info article{align-self:start}.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .projectIntro{padding:22px 0}.counter{padding-top:10px}
+}
+@media(max-width:480px){
+ .container{width:calc(100% - 28px)}.brand{font-size:19px}.brand img{width:32px;height:38px}
+ .navlinks a{font-size:12px}.hero h1{font-size:48px}.hero p{font-size:15px}.hero .btns{gap:8px}.btn{padding:0 15px;min-height:44px;font-size:14px}
+ .sectionHead h2,.miniTitle{font-size:22px}.sectionHead{align-items:flex-start}
+ .projectCard{grid-template-columns:38% 1fr}.projectCard .thumb{height:116px}.cardText h3{font-size:17px}.cardText p{font-size:12px}.tags{margin-top:7px}.tags span{font-size:10px;padding:1px 5px}
+ .skills{grid-template-columns:repeat(4,minmax(0,1fr))}.skill{font-size:10px;min-height:68px;padding:5px}.skill svg{width:20px;height:20px}
+ .contactBand{width:calc(100% - 20px)}.contactBand h2{font-size:26px}.contactActions .btn{width:100%}
+ .projectIntro h1{font-size:48px}.projectIntro p{font-size:15px}.info h2{font-size:40px}.info .d{font-size:15px}
+ .field{height:290px}.metrics div{padding:0 12px}.metrics dd{font-size:23px}.metrics dt{font-size:12px}
+ .tabs{gap:7px}.tabs button{padding:6px;min-height:88px}.tabs img{height:46px}.tabs .tabLabel{font-size:10px}.tabs .tabLabel small{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<nav aria-label="Secções"><div class="in"><a class="me" href="#topo">Echarme Kaya</a><div><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#contacto">Contacto</a></div></div></nav>
+<nav aria-label="Navegação principal">
+ <div class="container navinner">
+  <a class="brand" href="#inicio" id="brandHome"><img src="lampada.jpg" alt="Logo lâmpada E"><span>Echarme Kaya</span></a>
+  <div class="navlinks">
+   <a href="#inicio" id="navHome" class="active">Início</a><a href="#projetos" id="navProjects">Projetos</a><a href="#competencias" id="navSkills">Competências</a><a href="#formacao" id="navExperience">Formação</a><a href="#sobre" id="navAbout">Sobre</a><a href="#contacto" id="navContact">Contacto</a>
+  </div>
+  <div class="socials">
+   <a href="https://www.linkedin.com/in/echarme-kaya-6a39192b3/" aria-label="LinkedIn">in</a>
+   <a href="https://github.com/Kayaboook" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.51-1.29-1.25-1.63-1.25-1.63-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 .1.75 2.15 3.2 1.55.1-.73.39-1.22.7-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.08 1.14a10.7 10.7 0 0 1 5.6 0c2.14-1.44 3.08-1.14 3.08-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8z"/></svg></a>
+   <a href="https://www.instagram.com/echarme.ohm/" aria-label="Instagram">◎</a>
+  </div>
+  <a class="cv" href="CV.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>CV (PDF)</a>
+ </div>
+</nav>
 
-<header id="topo">
-<picture><source media="(max-width:860px)" srcset="lampada.jpg"><img src="lampada-larga.jpg" alt="Lâmpada de vidro com a letra E acesa e relâmpagos lá dentro, sobre uma placa de circuito iluminada"></picture>
-<div class="in who">
-<h1>Echarme Kaya</h1>
-<p class="say">No tempo certo, tudo entra em circuito.</p>
-<p>Finalista de Engenharia Eletrotécnica e das Telecomunicações na EST, em Castelo Branco. Desenho placas, programo e trabalho com eletrónica e telecomunicações.</p>
-<p class="btns"><a class="btn main" href="#projetos">Ver projetos</a><a class="btn" href="#contacto">Falar comigo</a></p>
-</div>
-</header>
+<main id="homeView">
+ <header class="hero" id="inicio">
+  <picture><source media="(max-width:800px)" srcset="lampada.jpg"><img src="lampada-larga.jpg" alt="Lâmpada com a letra E acesa num ambiente tecnológico"></picture>
+  <div class="container heroContent">
+   <div class="eyebrow">Engenharia e Telecomunicações</div>
+   <h1>Echarme <span>Kaya</span></h1>
+   <p>Finalista de Engenharia Eletrotécnica e das Telecomunicações no Instituto Politécnico de Castelo Branco. Tenho formação em Eletrotécnica e Frio e Climatização, e desenvolvo projetos em eletrónica, antenas, redes e programação, com foco em soluções práticas.</p>
+   <div class="btns"><a class="btn primary" href="#projetos" id="seeProjects"><svg viewBox="0 0 24 24"><path d="M5 14 2 17l5 5 3-3m4-4 5-5a5 5 0 0 0-7-7L7 8m4 4 5-5M3 9l4-1 1-4M15 21l1-4 4-1"/></svg>Ver Projetos</a><a class="btn" href="CV.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>Descarregar CV</a></div>
+  </div>
+ </header>
 
-<section class="band" id="projetos"><div class="in">
-<h2>Projetos em que trabalhei</h2>
-<div class="pj">
-<article>
-<div class="pic"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Bobina de deteção sobre o solo com um objeto metálico enterrado"><path d="M0 178H480V270H0Z" fill="#0a0326"/><g fill="none" stroke="#6fa8ff" stroke-width="5"><path d="M150 196a90 26 0 0 0 180 0" opacity=".9"/><path d="M118 206a122 44 0 0 0 244 0" opacity=".55"/><path d="M86 214a154 60 0 0 0 308 0" opacity=".3"/></g><ellipse cx="240" cy="160" rx="92" ry="20" fill="none" stroke="#ffb04d" stroke-width="12"/><path d="M240 150V84" stroke="#f3f0ff" stroke-width="10"/><rect x="176" y="38" width="128" height="50" rx="12" fill="#f3f0ff"/><circle cx="204" cy="63" r="9" fill="#ffb04d"/><path d="M228 63h54" stroke="#1a0d57" stroke-width="7" stroke-linecap="round"/><rect x="214" y="222" width="52" height="16" rx="8" fill="#ffb04d"/></svg></div>
-<h3>Robô detetor de metais</h3><p>Experiência em investigação num robô que procura metal no solo, pensado para a deteção de minas.</p><small>Investigação, robótica, sensores</small>
-</article>
-<article>
-<div class="pic"><img src="fonte12v.jpg" alt="Vista 3D da placa da fonte de 12 volts" loading="lazy"></div>
-<h3>Placa de uma fonte de 12 V</h3><p>PCB de duas camadas, com 90 × 60 mm, para uma fonte regulada com o 7812. Esquema, placa e vista 3D feitos em KiCad. Trabalho de grupo em Sistemas Embebidos.</p><small>KiCad, desenho de PCB</small><a href="https://github.com/Kayaboook/TP1_fonte-_de_alimentacao">Ver a documentação no GitHub</a>
-</article>
-<article>
-<div class="pic"><img src="nrf52840.jpg" alt="Vista 3D da placa com o microcontrolador nRF52840 e a antena impressa" loading="lazy"></div>
-<h3>Placa com nRF52840</h3><p>Placa de 50 × 40 mm para um microcontrolador com Bluetooth, com antena impressa e programação por SWD. Trabalho de grupo em Sistemas Embebidos.</p><small>KiCad, desenho de PCB</small><a href="https://github.com/Kayaboook/placa-nrf52840">Ver o projeto no GitHub</a>
-</article>
-<article>
-<div class="pic"><img class="osc" src="onda.png" alt="Onda sinusoidal gerada pela STM32, medida no osciloscópio" loading="lazy"></div>
-<h3>Programas para a STM32</h3><p>Cinco programas em C para a placa NUCLEO-L452RE-P, até um menu por porta série que gera ondas, lê a temperatura e controla LEDs por PWM. Na imagem, uma das ondas no osciloscópio. Trabalho de grupo em Sistemas Embebidos.</p><small>C, STM32, eletrónica</small><a href="https://github.com/Kayaboook/stm32-nucleo-l452re">Ver o projeto no GitHub</a>
-</article>
-<article>
-<div class="pic"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Microprocessador 8085 com uma chave de acesso"><g stroke="#6fa8ff" stroke-width="9" stroke-linecap="round"><path d="M104 74V44M148 74V44M192 74V44M236 74V44M280 74V44M324 74V44M368 74V44M104 226V196M148 226V196M192 226V196M236 226V196M280 226V196M324 226V196M368 226V196"/></g><rect x="70" y="74" width="332" height="122" rx="10" fill="#0a0326" stroke="#f3f0ff" stroke-width="6"/><path d="M70 118a18 18 0 0 1 0 34" fill="#1a0d57" stroke="#f3f0ff" stroke-width="6"/><text x="116" y="152" font-family="Saira,sans-serif" font-weight="700" font-size="50" fill="#f3f0ff">8085</text><g fill="none" stroke="#ffb04d" stroke-width="10" stroke-linecap="round"><circle cx="294" cy="135" r="20"/><path d="M314 135H370M352 135V152M370 135V148"/></g></svg></div>
-<h3>Validação de acessos no 8085</h3><p>Sistema que confirma utilizador e palavra-passe, escrito em Assembly para o microprocessador Intel 8085. Trabalho de grupo em Sistemas com Microprocessadores.</p><small>Assembly, microprocessadores</small><a href="https://github.com/Kayaboook/Validacao-acessos-8085">Ver o código no GitHub</a>
-</article>
-<article>
-<div class="pic"><svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Onda modulada em amplitude, com a envolvente a laranja"><path id="am" fill="none" stroke="#6fa8ff" stroke-width="4" stroke-linejoin="round"/><path id="ev" fill="none" stroke="#ffb04d" stroke-width="6" stroke-linecap="round"/></svg></div>
-<h3>Simulador de modulação AM e FM</h3><p>Simulador no navegador, com controlos em tempo real, para ver como o sinal muda. Acompanhado por gráficos gerados em Python.</p><small>Telecomunicações, JavaScript, Python</small>
-</article>
-</div>
-</div></section>
+ <section class="section container" id="projetosDestaque">
+  <div class="sectionHead"><h2>Projetos em destaque</h2><a class="orangeLink" href="#projetos" id="allProjects">Ver todos os projetos <span>➜</span></a></div>
+  <div class="featured">
+   <a class="projectCard" href="#projetos" data-project="1"><div class="thumb"><img src="antenas.webp" alt="Projeto de antenas direcionais"></div><div class="cardText"><span class="corner">↗</span><h3>Antenas Direcionais</h3><p>Projeto e simulação de antenas com ganho de 13,41 dBi.</p><div class="tags"><span>RF</span><span>Antenas</span><span>CST</span></div></div></a>
+   <a class="projectCard" href="#projetos" data-project="0"><div class="thumb"><img src="nrf.webp" alt="PCB com nRF52840"></div><div class="cardText"><span class="corner">↗</span><h3>PCB com nRF52840</h3><p>Desenvolvimento de uma PCB com Bluetooth LE para aplicações IoT.</p><div class="tags"><span>PCB</span><span>Embedded</span><span>BLE</span></div></div></a>
+   <a class="projectCard" href="#projetos" data-project="3"><div class="thumb"><img src="stm32.webp" alt="Sistema com STM32"></div><div class="cardText"><span class="corner">↗</span><h3>Sistema com STM32</h3><p>Aquisição, tratamento de dados e controlo com microcontrolador STM32.</p><div class="tags"><span>STM32</span><span>C</span><span>Eletrónica</span></div></div></a>
+  </div>
+ </section>
 
-<section class="band" id="ohm"><div class="in lab">
-<div class="ctl">
-<h2>Acende a lâmpada com a lei de Ohm</h2>
-<p>Muda a tensão e a resistência e vê a corrente a correr no circuito.</p>
-<div><label for="v">Tensão <output id="vo" for="v">9 V</output></label><input id="v" type="range" min="0" max="12" step="0.5" value="9"></div>
-<div><label for="r">Resistência <output id="ro" for="r">220 Ω</output></label><input id="r" type="range" min="100" max="1000" step="10" value="220"></div>
-<p id="msg" aria-live="polite">I = V / R = 9 V / 220 Ω = 40,9 mA</p>
-</div>
-<svg id="cir" viewBox="0 0 620 400" role="img" aria-label="Circuito com uma pilha, uma resistência e uma lâmpada com a letra E">
-<defs><radialGradient id="g"><stop offset="0" stop-color="#ffd08f"/><stop offset=".45" stop-color="#ffb04d" stop-opacity=".55"/><stop offset="1" stop-color="#ffb04d" stop-opacity="0"/></radialGradient></defs>
-<circle id="glow" cx="490" cy="200" r="126" fill="url(#g)"/>
-<g fill="none" stroke="#7fb2ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path id="w1" d="M130 184V66H218L228 46L248 86L268 46L288 86L308 46L328 86L338 66H490V140"/><path id="w2" d="M490 260V338H130V216"/></g>
-<g id="dots" fill="none" stroke="#ffb04d" stroke-width="11" stroke-linecap="round" stroke-dasharray="0 34"><path d="M130 184V66H218L228 46L248 86L268 46L288 86L308 46L328 86L338 66H490V140"/><path d="M490 260V338H130V216"/></g>
-<path d="M92 184H168" stroke="#f3f0ff" stroke-width="8" stroke-linecap="round"/><path d="M112 216H148" stroke="#f3f0ff" stroke-width="14" stroke-linecap="round"/>
-<circle cx="490" cy="200" r="60" fill="#0a0326" fill-opacity=".55" stroke="#f3f0ff" stroke-width="6"/>
-<path id="fil" d="M512 170H470V230H512M470 200H506" fill="none" stroke="#ffb04d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<text id="vt" x="80" y="209" text-anchor="end" font-size="26">9 V</text><text id="rt" x="278" y="126" text-anchor="middle" font-size="26">220 Ω</text>
-<text id="i" x="292" y="222" text-anchor="middle" font-size="48" style="font-weight:700;fill:#ffb04d">40,9 mA</text><text x="292" y="256" text-anchor="middle" font-size="24" style="font-weight:500">corrente</text>
-</svg>
-</div></section>
+ <div class="container lowerGrid">
+  <section id="competencias"><h2 class="miniTitle">Competências</h2><div class="skills">
+   <div class="skill"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4"/></svg>Eletrónica<br>de Circuitos</div>
+   <div class="skill"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 14h6v6h-6zM10 7h4v4m-7 3v4h4m4-7 4-4"/></svg>PCB<br>Design</div>
+   <div class="skill"><svg viewBox="0 0 24 24"><path d="M12 20V9m-4 11h8M5 14a10 10 0 0 1 14 0M2 10a14 14 0 0 1 20 0M9 5a5 5 0 0 1 6 0"/></svg>RF e<br>Antenas</div>
+   <div class="skill"><svg viewBox="0 0 24 24"><path d="m8 8-5 4 5 4m8-8 5 4-5 4M14 4l-4 16"/></svg>Programação<br>(C, Python)</div>
+   <div class="skill"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="18" cy="19" r="2"/><path d="m7 11 9-5M7 13l9 5"/></svg>Redes e<br>Telecomunicações</div>
+   <div class="skill"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4"/></svg>Sistemas<br>Embebidos</div>
+   <div class="skill"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 13.5a7 7 0 0 0 0-3l2-1.5-2-3-2.3 1a7 7 0 0 0-2.5-1.4L14 3h-4l-.3 2.6a7 7 0 0 0-2.5 1.4L5 6 3 9l2 1.5a7 7 0 0 0 0 3L3 15l2 3 2.2-1a7 7 0 0 0 2.5 1.4L10 21h4l.3-2.6a7 7 0 0 0 2.5-1.4l2.2 1 2-3z"/></svg>Simulação<br>(CST, LTspice)</div>
+   <div class="skill"><svg viewBox="0 0 24 24"><path d="m14 6 4-4 4 4-4 4M2 22l10-10m-5 0 5 5m-8-8 5 5m7 2 4 4m-2-7 3 3"/></svg>Testes e<br>Validação</div>
+  </div></section>
+  <section id="experiencia"><h2 class="miniTitle">Formação prática</h2><div class="experience"><div class="symbol">❄</div><div><h3>Formação em Frio e Climatização</h3><p>Formação profissional realizada em Benguela (2023–2024), com preparação para instalação, manutenção e diagnóstico de sistemas de refrigeração e climatização. À procura da primeira oportunidade profissional nesta área.</p></div></div></section>
+  <section id="sobre" class="about"><h2 class="miniTitle">Sobre mim</h2><p>Sou estudante de Engenharia Eletrotécnica e das Telecomunicações no Instituto Politécnico de Castelo Branco (2024–atual), com formação anterior em Eletrotécnica e experiência formativa em Frio e Climatização. Tenho interesse em instalações elétricas, eletrónica, RF, redes e sistemas embebidos. Sou dedicado, proativo, organizado e valorizo o trabalho em equipa e a comunicação. Procuro uma oportunidade de estágio ou de início de carreira para aplicar os conhecimentos académicos, desenvolver competências práticas e contribuir para projetos reais.</p></section>
+ </div>
 
-<section class="band" id="sobre"><div class="in two">
-<div><h2>Estudei o frio. Agora trato da corrente.</h2><p>Tenho formação profissional em frio e climatização. Agora estou no último ano do curso e quero fazer carreira em eletrónica e telecomunicações.</p></div>
-<div><h3>Onde me sinto em casa</h3><ul><li>Eletrónica e análise de circuitos</li><li>Desenho de PCB</li><li>Programação</li><li>Telecomunicações</li><li>Inglês</li></ul></div>
-</div></section>
+ <section class="container section" id="formacao">
+  <div class="sectionHead"><h2>Formação e outras competências</h2></div>
+  <div class="featured">
+   <article class="projectCard infoCard"><div class="cardText" style="padding:12px"><h3>Formação Académica</h3><p><strong>Engenharia Eletrotécnica e das Telecomunicações</strong><br>Instituto Politécnico de Castelo Branco · 2024–atual</p><p style="margin-top:10px"><strong>Ensino Médio — Eletrotécnica e Telecomunicações</strong><br>Instituto Médio Politécnico de Benguela · 2020–2023</p></div></article>
+   <article class="projectCard infoCard"><div class="cardText" style="padding:12px"><h3>Formação Profissional</h3><p><strong>Frio e Climatização</strong><br>Academia de Artes Multiformas MM e Consultoria de Benguela · 2023–2024</p><p style="margin-top:10px">Participação no UBUNTO — Academia de Líderes (outubro de 2024) e Career SUMMIT 2025 (abril de 2025), no Instituto Politécnico de Castelo Branco.</p></div></article>
+   <article class="projectCard infoCard"><div class="cardText" style="padding:12px"><h3>Ferramentas e Idiomas</h3><p><strong>Ferramentas:</strong> Microsoft Office, Multisim, PSPICE, Canva, Git e Logisim.</p><p style="margin-top:8px"><strong>Programação:</strong> C e Python · <strong>Sistemas:</strong> Windows, instrumentação e medidas.</p><p style="margin-top:8px"><strong>Idiomas:</strong> Português (nativo) e Inglês (B2).</p></div></article>
+  </div>
+ </section>
 
-<footer class="band" id="contacto"><div class="in">
-<h2>Tens um projeto ou uma vaga? Fala comigo.</h2>
-<p>Procuro oportunidades em eletrónica e telecomunicações.</p>
-<div class="btns"><a class="btn main" href="https://www.linkedin.com/in/echarme-kaya-6a39192b3/">LinkedIn</a><a class="btn" href="https://www.instagram.com/echarme.ohm/">Instagram</a><a class="btn" href="https://github.com/Kayaboook">GitHub</a></div>
-</div></footer>
+ <section class="contactBand" id="contacto"><div class="circuit"></div><div><h2>Vamos conversar?</h2><p>Estou disponível para oportunidades, parcerias ou novos projetos.</p></div><div class="contactActions"><a class="btn primary" href="mailto:bernardokaya3@gmail.com"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Contactar por email</a></div><div class="socialTiles"><a href="https://www.linkedin.com/in/echarme-kaya-6a39192b3/" aria-label="LinkedIn">in</a><a href="https://github.com/Kayaboook" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.51-1.29-1.25-1.63-1.25-1.63-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 .1.75 2.15 3.2 1.55.1-.73.39-1.22.7-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.08 1.14a10.7 10.7 0 0 1 5.6 0c2.14-1.44 3.08-1.14 3.08-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.62 5.23-5.11 5.51.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8z"/></svg></a><a href="https://www.instagram.com/echarme.ohm/" aria-label="Instagram">◎</a></div></section>
+ <footer class="container">© Echarme Kaya · Portfólio de Engenharia Eletrotécnica e Telecomunicações</footer>
+</main>
 
+<section id="projectsView" aria-label="Portfólio de projetos">
+ <div class="projectIntro"><div class="container"><div class="eyebrow">Portfólio de projetos</div><h1>Projetos</h1><p>Projetos de eletrónica, RF, antenas, redes e programação, focados em aplicações reais e de alto desempenho.</p></div></div>
+ <div class="container viewer">
+  <div class="counter"><span id="current">1</span> / 6</div>
+  <div class="stage">
+   <div class="info">
+    <article><p class="pos">Desenho de PCB</p><h2>Placa com nRF52840</h2><p class="d">Uma placa Bluetooth com a antena desenhada no próprio cobre. O mais difícil foi passar as pistas entre os 73 terminais do microcontrolador, em só duas camadas.</p><dl class="metrics"><div><dt>Dimensões</dt><dd>50 × 40 mm</dd></div><div><dt>Terminais</dt><dd>73</dd></div><div><dt>Camadas</dt><dd>2</dd></div><div><dt>Alimentação</dt><dd>3,3 V</dd></div></dl><div class="actions"><a class="btn primary detail" href="https://github.com/Kayaboook/placa-nrf52840" target="_blank" rel="noopener">↗ Ver Detalhes</a><a class="btn" href="https://github.com/Kayaboook/placa-nrf52840" target="_blank" rel="noopener">GitHub / Ficheiros</a></div></article>
+    <article><p class="pos">Antenas</p><h2>Quatro antenas, um feixe</h2><p class="d">Uma antena sozinha espalha a energia. Quatro em fila concentram-na numa direção. Desenhado e simulado no CST, com as contas feitas em Python.</p><dl class="metrics"><div><dt>Ganho</dt><dd>13,41 dBi</dd></div><div><dt>Eficiência</dt><dd>94,62%</dd></div><div><dt>Frequência</dt><dd>3,2 GHz</dd></div></dl><div class="actions"><a class="btn primary detail" href="https://github.com/Kayaboook/agregado-antenas-patch" target="_blank" rel="noopener">↗ Ver Detalhes</a><a class="btn" href="https://github.com/Kayaboook/agregado-antenas-patch" target="_blank" rel="noopener">GitHub / Ficheiros</a></div></article>
+    <article><p class="pos">Desenho de PCB</p><h2>Fonte de 12 V</h2><p class="d">Uma fonte regulada, do esquema aos ficheiros de fabrico. As contas mostraram que o regulador aquecia mais do que a própria carga, por isso leva dissipador.</p><dl class="metrics"><div><dt>Saída</dt><dd>12 V</dd></div><div><dt>Corrente</dt><dd>250 mA</dd></div><div><dt>Dissipação</dt><dd>5,5 W</dd></div></dl><div class="actions"><a class="btn primary detail" href="https://github.com/Kayaboook/TP1_fonte-_de_alimentacao" target="_blank" rel="noopener">↗ Ver Detalhes</a><a class="btn" href="https://github.com/Kayaboook/TP1_fonte-_de_alimentacao" target="_blank" rel="noopener">GitHub / Ficheiros</a></div></article>
+    <article><p class="pos">Programação em C</p><h2>Programas para a STM32</h2><p class="d">Do primeiro LED a piscar até um menu por porta série que gera ondas, lê a temperatura e controla o brilho de LEDs. A onda da imagem saiu da placa.</p><dl class="metrics"><div><dt>Programas</dt><dd>5</dd></div><div><dt>Comandos</dt><dd>10</dd></div><div><dt>DAC</dt><dd>12 bits</dd></div><div><dt>Frequência</dt><dd>4 Hz</dd></div></dl><div class="actions"><a class="btn primary detail" href="https://github.com/Kayaboook/stm32-nucleo-l452re" target="_blank" rel="noopener">↗ Ver Detalhes</a><a class="btn" href="https://github.com/Kayaboook/stm32-nucleo-l452re" target="_blank" rel="noopener">GitHub / Ficheiros</a></div></article>
+    <article><p class="pos">Telecomunicações</p><h2>Rede telefónica</h2><p class="d">Quantas linhas precisam cinco cidades para quase ninguém encontrar a rede ocupada? Primeiro as contas de tráfego, depois oito horas simuladas.</p><dl class="metrics"><div><dt>Chamadas</dt><dd>71 485</dd></div><div><dt>Bloqueadas</dt><dd>0,3%</dd></div><div><dt>Circuitos</dt><dd>711</dd></div></dl><div class="actions"><a class="btn primary detail" href="https://github.com/Kayaboook/rede-telefonica-comnet" target="_blank" rel="noopener">↗ Ver Detalhes</a><a class="btn" href="https://github.com/Kayaboook/rede-telefonica-comnet" target="_blank" rel="noopener">GitHub / Ficheiros</a></div></article>
+    <article><p class="pos">Redes</p><h2>Rede Albiafrica</h2><p class="d">A rede completa de uma empresa fictícia. Fiquei com os edifícios 1 e 2, onde estão os servidores e a saída para a Internet.</p><dl class="metrics"><div><dt>Edifícios</dt><dd>4</dd></div><div><dt>Servidores</dt><dd>5</dd></div><div><dt>Sub-redes</dt><dd>6</dd></div></dl><div class="actions"><a class="btn primary detail" href="https://github.com/Kayaboook/rede-empresa-albiafrica" target="_blank" rel="noopener">↗ Ver Detalhes</a><a class="btn" href="https://github.com/Kayaboook/rede-empresa-albiafrica" target="_blank" rel="noopener">GitHub / Ficheiros</a></div></article>
+   </div>
+   <div class="field"><div class="beam"></div><div class="floor"></div><img src="nrf.webp" alt="PCB com nRF52840"><img src="antenas.webp" alt="Projeto de antenas patch"><img src="fonte.webp" alt="Fonte de alimentação de 12 V"><img src="stm32.webp" alt="Sistema STM32"><img src="telefonica.webp" alt="Simulação da rede telefónica"><img src="albiafrica.webp" alt="Topologia da rede Albiafrica"><button id="prev" type="button" aria-label="Projeto anterior"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button id="next" type="button" aria-label="Projeto seguinte"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
+  </div>
+  <div class="tabs">
+   <button type="button" aria-label="Placa com nRF52840"><img src="nrf.webp" alt=""><span class="tabLabel"><small>01</small>PCB com<br>nRF52840</span></button>
+   <button type="button" aria-label="Quatro antenas, um feixe"><img src="antenas.webp" alt=""><span class="tabLabel"><small>02</small>Antenas<br>Direcionais</span></button>
+   <button type="button" aria-label="Fonte de 12 V"><img src="fonte.webp" alt=""><span class="tabLabel"><small>03</small>Fonte de<br>12 V</span></button>
+   <button type="button" aria-label="Programas para STM32"><img src="stm32.webp" alt=""><span class="tabLabel"><small>04</small>Sistema<br>STM32</span></button>
+   <button type="button" aria-label="Rede telefónica"><img src="telefonica.webp" alt=""><span class="tabLabel"><small>05</small>Rede<br>Telefónica</span></button>
+   <button type="button" aria-label="Rede Albiafrica"><img src="albiafrica.webp" alt=""><span class="tabLabel"><small>06</small>Rede<br>Albiafrica</span></button>
+  </div>
+ </div>
+ <footer class="container"><a class="orangeLink" href="#inicio" id="backHome">← Voltar à página inicial</a></footer>
+</section>
 <script>
-{
-const $=i=>document.getElementById(i),v=$('v'),r=$('r');
-const f=(n,d)=>n.toLocaleString('pt-PT',{minimumFractionDigits:d,maximumFractionDigits:d});
-let I=0,off=0,last=0,seen=false;
-const draw=()=>{
- const V=+v.value,R=+r.value;I=V/R*1000;
- const b=Math.pow(I/120,.45),vs=f(V,V%1?1:0)+' V';
- $('vo').textContent=$('vt').textContent=vs;$('ro').textContent=$('rt').textContent=R+' Ω';
- $('i').textContent=f(I,1)+' mA';
- $('msg').textContent='I = V / R = '+vs+' / '+R+' Ω = '+f(I,1)+' mA. '+(V===0?'Sem tensão não há corrente.':I<15?'Pouca corrente, luz fraca.':I<70?'Já se vê bem.':'Brilho forte.');
- $('glow').style.opacity=b;$('fil').style.opacity=.18+.82*b;$('dots').style.opacity=V?1:0;
-};
-v.oninput=r.oninput=draw;draw();
-const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const step=t=>{if(!seen)return;off-=Math.min(t-last,50)*I*.0022;last=t;$('dots').setAttribute('stroke-dashoffset',(off%34).toFixed(1));requestAnimationFrame(step)};
-if(!calm)new IntersectionObserver(e=>{const s=e[e.length-1].isIntersecting;if(s&&!seen){seen=true;last=performance.now();requestAnimationFrame(step)}else if(!s)seen=false}).observe($('cir'));
-let a='',e='';
-for(let x=20;x<=460;x+=1){const m=62+42*Math.sin((x-20)/440*Math.PI*4);a+=(a?'L':'M')+x+' '+(135-m*Math.sin((x-20)/440*Math.PI*52)).toFixed(1);e+=(e?'L':'M')+x+' '+(135-m).toFixed(1)}
-$('am').setAttribute('d',a);$('ev').setAttribute('d',e);
-}
+(()=>{
+ const home=document.getElementById('homeView'),projects=document.getElementById('projectsView');
+ const navHome=document.getElementById('navHome'),navProjects=document.getElementById('navProjects');
+ const allImgs=[...document.querySelectorAll('.field>img')],articles=[...document.querySelectorAll('.info article')],tabs=[...document.querySelectorAll('.tabs button')],n=allImgs.length;
+ let at=0,autoplay=false,interval=null,seen=false;
+ const X=[0,46,63,74,81,-46],S=[1,.5,.34,.23,.16,.7],B=[1,.5,.34,.24,.16,.2],O=[1,1,1,.9,.7,0],Y=[0,46,76,98,114,0];
+ function show(k,quiet=false){
+  at=(k+n)%n;document.getElementById('current').textContent=at+1;
+  const field=document.querySelector('#projectsView .field'),w=field.clientWidth/100,h=field.clientHeight/520;
+  allImgs.forEach((img,i)=>{const p=(i-at+n)%n;img.style.setProperty('--x',X[p]*w+'px');img.style.setProperty('--y',-Y[p]*h+'px');img.style.setProperty('--s',S[p]);img.style.setProperty('--b',B[p]);img.style.setProperty('--o',O[p]);img.style.setProperty('--z',9-p);img.setAttribute('aria-hidden',p?'true':'false')});
+  articles.forEach((a,i)=>a.classList.toggle('on',i===at));
+  tabs.forEach((b,i)=>b.setAttribute('aria-current',i===at?'true':'false'));
+ }
+ function showProjects(k=at){home.style.display='none';projects.style.display='block';navProjects.classList.add('active');navHome.classList.remove('active');document.querySelectorAll('.navlinks a').forEach(a=>{if(a!==navProjects&&a!==navHome)a.classList.remove('active')});show(k,true);window.scrollTo({top:0,behavior:'smooth'});location.hash='projetos'}
+ function showHome(){projects.style.display='none';home.style.display='block';navHome.classList.add('active');navProjects.classList.remove('active');window.scrollTo({top:0,behavior:'smooth'});location.hash='inicio'}
+ document.getElementById('navProjects').addEventListener('click',e=>{e.preventDefault();showProjects(0)});
+ document.getElementById('allProjects').addEventListener('click',e=>{e.preventDefault();showProjects(0)});
+ document.getElementById('seeProjects').addEventListener('click',e=>{e.preventDefault();showProjects(0)});
+ document.getElementById('navHome').addEventListener('click',e=>{e.preventDefault();showHome()});
+ document.getElementById('brandHome').addEventListener('click',e=>{e.preventDefault();showHome()});
+ ['navSkills','navExperience','navAbout','navContact'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{if(projects.style.display!=='block')return;e.preventDefault();const h=e.currentTarget.hash;projects.style.display='none';home.style.display='block';navProjects.classList.remove('active');document.querySelector(h).scrollIntoView();history.replaceState(null,'',h)}));
+ document.getElementById('backHome').addEventListener('click',e=>{e.preventDefault();showHome()});
+ document.querySelectorAll('.projectCard[data-project]').forEach(card=>card.addEventListener('click',e=>{e.preventDefault();showProjects(Number(card.dataset.project))}));
+ document.getElementById('prev').onclick=()=>show(at-1);document.getElementById('next').onclick=()=>show(at+1);
+ tabs.forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+ allImgs.forEach((img,i)=>img.addEventListener('click',()=>show(i===at?at+1:i)));
+ let touchX=null;const stage=document.querySelector('#projectsView .stage');
+ stage.addEventListener('touchstart',e=>touchX=e.touches[0].clientX,{passive:true});
+ stage.addEventListener('touchend',e=>{if(touchX===null)return;const d=e.changedTouches[0].clientX-touchX;if(Math.abs(d)>45)show(at+(d<0?1:-1));touchX=null},{passive:true});
+ document.addEventListener('keydown',e=>{if(projects.style.display==='block'){if(e.key==='ArrowRight')show(at+1);if(e.key==='ArrowLeft')show(at-1);if(e.key==='Escape')showHome()}});
+ const observer=new ResizeObserver(()=>show(at,true));observer.observe(document.querySelector('#projectsView .field'));
+ if(location.hash==='#projetos')showProjects(0);else show(0,true);
+})();
 </script>
 </body>
 </html>
